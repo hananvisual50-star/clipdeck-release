@@ -84,6 +84,8 @@ Free · No account · No ads · Windows 10 and 11 (64-bit)
 
 Copy **every file** of a composition into one folder, for example on a USB drive. ClipDeck also makes a new composition file that uses the copies, ready to open on another computer.
 
+![Collect every file of a show into one folder](images/collect-show.jpg)
+
 ### ⬇ Download YouTube videos
 
 - Paste a link, check the video, and choose **1080p**, **720p**, or **MP3**.
@@ -92,8 +94,6 @@ Copy **every file** of a composition into one folder, for example on a USB drive
 - Choose where the files are saved.
 
 The first time, ClipDeck gets the download tools it needs (about 68 MB, only once).
-
-> Please download only your own videos, or videos you have permission to use.
 
 ![Download YouTube videos as 1080p, 720p, or MP3](images/download-youtube.jpg)
 
@@ -109,6 +109,8 @@ The first time, ClipDeck gets the download tools it needs (about 68 MB, only onc
 
 - Make images bigger or smaller by percent, or type the exact width and height.
 - Save as PNG or JPG, many images at once.
+
+![Resize many images at once](images/resize-images.jpg)
 
 ### 🪶 Light, so Arena gets the power
 
