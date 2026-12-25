@@ -1,77 +1,161 @@
+<div align="center">
+
 # ClipDeck
 
-**The clip library for VJs who use Resolume Arena.** Find clips by looking at them, preview them in full, convert them to DXV3, and drag them straight into Arena.
+### Stop searching for clips. Start playing them.
 
-Free, for Windows 10 and 11 (64-bit).
+The free clip library for VJs who use **Resolume Arena**.<br>
+Find, preview, trim, convert, and drag your clips into Arena, all in one window.
 
-**[⬇ Download the latest version](https://github.com/hananvisual50-star/clipdeck-release/releases/latest)**
+**[⬇ Download ClipDeck for Windows](https://github.com/hananvisual50-star/clipdeck-release/releases/latest)**
+
+Free · No account · No ads · Windows 10 and 11 (64-bit)
+
+</div>
 
 ![ClipDeck library with clips sorted into show folders](images/library.jpg)
 
-## What is it for?
+## Why VJs need it
 
-VJ clips pile up fast: hundreds of loops with names like `128241-740907015.mov`, spread over many folders and drives. ClipDeck shows them all as thumbnails, so you can pick the right loop in seconds, get it ready for Arena, and check that nothing is missing before the show.
+| Without ClipDeck | With ClipDeck |
+|---|---|
+| Hundreds of loops named `128241-740907015.mov` | See every clip as a picture, and filter by color |
+| Windows can't play your DXV files | Preview DXV and HAP in full, with sound |
+| One app to convert, one to trim, one for audio, one to download | All of it in one window |
+| "Missing file" when you open the show at the venue | Check show finds it before you leave home |
+| Copying clips to a USB drive one by one | Collect copies the whole show in one go |
 
-Your original files are never changed when you convert or resize.
+## Everything it can do
 
-## Features
+[Find clips](#-find-the-right-clip-in-seconds) · [Preview and trim](#-preview-and-trim) · [Convert video](#-convert-video-for-arena) · [Drag into Arena](#-drag-straight-into-resolume-arena) · [Check show](#-check-your-show-before-you-go) · [Collect](#-collect-the-whole-show) · [YouTube](#-download-youtube-videos) · [Audio](#-convert-audio-to-wav) · [Images](#-resize-and-convert-images)
 
-### Find clips fast
-- Thumbnails that move when you point at them
-- Filter by color, motion speed, codec, video, image, or audio
-- Folders for each show, filled from any drive, with subfolders like in Explorer
-- Favorites, search, and a finder for duplicate files
+### 🔍 Find the right clip in seconds
+
+- **Filter by color.** Need something red? Click the red dot.
+- **Filter by motion** (slow, medium, fast), **type** (video, image, audio), **codec**, or clips with **alpha**.
+- **Folders for each show.** Make one for "Wedding" and one for "Festival", and add folders from any drive. Subfolders open like in Explorer.
+- **Drop files or folders** from Explorer to add them.
+- **Search, sort, and favorites.**
+- **Hide originals.** When a clip already has a DXV version, you see only the one you need.
+- **Duplicates.** ClipDeck finds extra copies of the same file, so you can free up disk space.
 
 ![Filter by type, motion, and codec](images/filter.jpg)
 
-### Preview and trim
-- Full preview with sound, also for DXV and HAP files
-- Set In and Out, watch the loop, and save only that part as a new clip
+### ▶ Preview and trim
+
+- Click a clip to watch it in full, with sound. DXV and HAP work too.
+- Set **In** and **Out**, watch the loop, and save only that part as a new clip.
+- Use the keyboard: `Space` to play, `I` and `O` for In and Out, arrows for the next clip.
 
 ![Preview with In and Out points](images/preview-trim.jpg)
 
-### Convert for Arena
-- Video to DXV3, HAP, HAP Alpha, or HAP Q, many clips at once
-- Clips that are already DXV or HAP are skipped
-- Resize or convert images to PNG or JPG
-- For DXV3 with alpha or High Quality, open the clip in Resolume Alley with one click
+### ⚡ Convert video for Arena
+
+- Turn MP4, MOV, and other videos into **DXV3**, **HAP**, **HAP Alpha**, or **HAP Q**.
+- Convert **many clips at once**. Clips that are already DXV or HAP are skipped.
+- Change the size, keep or remove the sound, and choose the folder and file name.
+- A warning shows which files in a folder are not ready for Arena, with one **Convert all** button.
+- **Your original files are never changed.**
+
+> DXV3 from ClipDeck is Normal Quality without alpha. For DXV3 with alpha or High Quality, one click opens the clip in Resolume Alley.
 
 ![Convert settings](images/convert.jpg)
 
-### Convert audio to WAV
-- MP3, M4A, FLAC, and more to WAV, the audio format Arena plays
-- Add many files or a whole folder at once
-- Save only the sound of a video
+### 🎛 Drag straight into Resolume Arena
+
+- Select one clip or many, and drag them onto the clip slots in Arena.
+- Clips that are already in your decks get a mark, so you don't add them twice.
+
+![Select many clips and drag them to Arena](images/select-clips.jpg)
+
+### ✅ Check your show before you go
+
+**Check show** reads your Arena composition and tells you:
+
+- which files are **missing**, with the deck, layer, and column
+- which **drives** are not connected
+- which files are **not DXV, HAP, or WAV** yet
+- which clips have a **better version** that Arena doesn't use yet
+- which clips have a **different ratio** than your composition
+
+![Check show finds a missing file](images/check-show.jpg)
+
+### 📦 Collect the whole show
+
+Copy **every file** of a composition into one folder, for example on a USB drive. ClipDeck also makes a new composition file that uses the copies, ready to open on another computer.
+
+### ⬇ Download YouTube videos
+
+- Paste a link, check the video, and choose **1080p**, **720p**, or **MP3**.
+- Add as many links as you like. Two download at the same time, and the rest wait in line.
+- Close the window and keep working. Downloads continue in the background.
+- Choose where the files are saved.
+
+The first time, ClipDeck gets the download tools it needs (about 68 MB, only once).
+
+> Please download only your own videos, or videos you have permission to use.
+
+![Download YouTube videos as 1080p, 720p, or MP3](images/download-youtube.jpg)
+
+### 🔊 Convert audio to WAV
+
+- Arena plays WAV, not MP3. Turn MP3, M4A, AAC, FLAC, OGG, and more into WAV.
+- Add many files or a **whole folder** at once.
+- **Extract audio** saves only the sound of a video.
 
 ![Convert many audio files at once](images/convert-audio.jpg)
 
-### Work with Resolume Arena
-- Drag one or many clips from ClipDeck onto clip slots in Arena
-- See which clips are already in your decks
-- **Check show** reads your composition and finds missing files, unplugged drives, and clips that are not ready
-- **Collect** copies every file of a composition into one folder, for example on a USB drive
+### 🖼 Resize and convert images
 
-### Also inside
-- Download YouTube videos as MP4 or MP3. Only for your own videos or ones you have permission to use
-- Light on your computer: no load when idle, and the preview pauses when you minimize
-- Updates itself: ClipDeck tells you when a new version is ready
+- Make images bigger or smaller by percent, or type the exact width and height.
+- Save as PNG or JPG, many images at once.
+
+### 🪶 Light, so Arena gets the power
+
+- Uses almost no CPU when you are not doing anything.
+- Converting runs at low priority, and the preview pauses when you minimize ClipDeck.
+- Updates are easy: ClipDeck tells you when a new version is ready, and you click **Update now**.
 
 ## Install
 
-1. [Download](https://github.com/hananvisual50-star/clipdeck-release/releases/latest) the file `ClipDeck-Setup-….exe`. You don't need the `.sig` file; ClipDeck uses it to check updates.
+1. **[Download ClipDeck](https://github.com/hananvisual50-star/clipdeck-release/releases/latest)**: choose the file `ClipDeck-Setup-….exe`.
 2. Open it and click **Install**.
-3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This appears because the installer has no paid certificate yet. Only do this for a file you downloaded from this page.
+3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
 
-## First steps
+> **Why does Windows show this?** The installer does not have a paid certificate yet, so Windows doesn't know it. Only continue with a file you downloaded from this page.
+>
+> You don't need the `.sig` file. ClipDeck uses it to check that updates are real.
 
-1. Click **+** next to **Folders**, give it the name of your show, and add your clip folders.
-2. Click a thumbnail to preview it. **Ctrl+click** to select more than one.
-3. Click **Convert** if clips are not DXV3 yet, then drag them into Arena.
+## Start in one minute
 
-To see which clips are already in Arena, turn on the webserver in Arena: **Preferences > Webserver**.
+1. Click **+** next to **Folders**, type the name of your show, and add your clip folders.
+2. Click a clip to preview it. Use **Ctrl+click** to select more than one.
+3. Click **Convert** if your clips are not DXV yet.
+4. Drag them into Arena.
 
-## Contact
+To see which clips are already in your decks, turn on the webserver in Arena: **Preferences > Webserver**.
 
-Made by **HANAN VJ** · [TikTok](https://www.tiktok.com/@hanandifaa) · [Instagram](https://www.instagram.com/hanandifa/)
+## Questions
 
-ClipDeck is not affiliated with Resolume.
+**Is it really free?** Yes. There is no account and no license key.
+
+**Do I need Resolume Arena?** No. You can use the library, preview, convert, and download without it. ClipDeck is just made to work best with Arena.
+
+**Does it work on Mac?** Not now. Only Windows 10 and 11.
+
+**Does it move or change my clips?** No. Converting always makes a new file. ClipDeck deletes a file only when you ask, and it goes to the Recycle Bin.
+
+---
+
+<div align="center">
+
+### Ready for your next show?
+
+**[⬇ Download ClipDeck, free](https://github.com/hananvisual50-star/clipdeck-release/releases/latest)**
+
+Made by a VJ, for VJs: **HANAN VJ**<br>
+[TikTok](https://www.tiktok.com/@hanandifaa) · [Instagram](https://www.instagram.com/hanandifa/)
+
+<sub>ClipDeck is not affiliated with Resolume or YouTube.</sub>
+
+</div>
